@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Refined graphite / charcoal base with muted champagne gold accent */
+  --background: 213 28% 5%;
+  --surface: 213 24% 7%;
+  --surface-2: 214 22% 9%;
+  --surface-3: 214 20% 12%;
+  --foreground: 210 24% 96%;
+  --muted: 214 14% 64%;
+  --faint: 214 12% 44%;
+  --border: 214 18% 16%;
+  --gold: 39 64% 62%;
+  --positive: 146 44% 51%;
+  --negative: 348 52% 63%;
+  --info: 218 92% 73%;
+  --radius: 16px;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  background-color: hsl(var(--background));
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "ss01", "cv01";
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Subtle premium scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 999px;
+  border: 3px solid hsl(var(--background));
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--surface-3));
+}
+
+.hairline-grid {
+  background-image:
+    linear-gradient(hsl(var(--border) / 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border) / 0.4) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
